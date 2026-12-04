@@ -209,11 +209,11 @@ const lumOfCss = `
   await page.waitForTimeout(1800);
 
   const text = await page.evaluate(() => document.body.innerText.replace(/\s+/g, ' '));
-  ok('자동화 테스트 수치 1,702건 유지', text.includes('1,702'), text.includes('1,702') ? '' : '미발견');
+  ok('자동화 테스트 수치 2,070건 유지', text.includes('2,070'), text.includes('2,070') ? '' : '미발견');
   ok(
-    '프로젝트별 테스트 수치 640 · 751 · 255 · 56',
-    ['640 tests', '751 tests', '255 tests', '56 tests'].every((v) => text.includes(v)),
-    ['640', '751', '255', '56'].map((v) => `${v}:${text.includes(`${v} tests`)}`).join(' · '),
+    '프로젝트별 테스트 수치 640 · 997 · 377 · 56',
+    ['640 tests', '997 tests', '377 tests', '56 tests'].every((v) => text.includes(v)),
+    ['640', '997', '377', '56'].map((v) => `${v}:${text.includes(`${v} tests`)}`).join(' · '),
   );
   ok('메일 주소 seounghye95@naver.com 유지', text.includes('seounghye95@naver.com'));
   ok('케이스 4개', (await page.locator('.case').count()) === 4);

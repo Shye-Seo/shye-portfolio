@@ -2,12 +2,12 @@
  * 이 페이지에 쓰이는 모든 사실 정보·문구·링크를 한 곳에 모아 둡니다.
  * 수치와 문장을 고칠 때는 이 파일만 수정하면 됩니다.
  *
- * 수치 출처: 각 저장소 README의 최종 검증 기록(2026-11-21 실전 디벨롭 반영)
+ * 수치 출처: 각 저장소 README의 최종 검증 기록(2026-12-04 저장소 README 대조)
  *  - commerce-seller-analytics : Vitest 481 · PHPUnit 135 · Playwright E2E 24 = 640
- *  - sns-shortform-automation  : Vitest 566 · PHPUnit 185 = 751 (커버리지 89.7%)
- *  - prop-data-hub             : 단위·통합 239 + Playwright E2E 16 = 255
+ *  - sns-shortform-automation  : Vitest 812 · PHPUnit 185 = 997 (커버리지 86.2%)
+ *  - prop-data-hub             : 단위·통합 358 + Playwright E2E 19 = 377
  *  - voice-guard-ios           : Swift XCTest 45 · DSP 시나리오 11 = 56
- *  - 합계 = 1,702
+ *  - 합계 = 2,070
  *
  * 경력 항목 출처: 전 직장(주식회사 채티스 · SellingStorm) 실무 아카이브
  *  - downloads/chatis_career_archive.md, 2026-08 커밋·업무 메일 기록
@@ -34,7 +34,7 @@ export const OPENING = {
   lead:
     '채티스(SellingStorm · chatis.net)에서 아임웹·카페24·고도몰 쇼핑몰에 들어가는 커머스 기능을 만들었습니다. 쿠폰·응모 프로모션, 카카오톡 선물하기 공유, 인스타그램 위젯, 앱스토어 OAuth 연동을 프론트엔드부터 MySQL 스키마와 운영 화면까지 한 사람이 맡았습니다. 지금은 같은 문제를 네 개의 공개 프로젝트로 다시 구현해 코드와 라이브 데모로 남겼습니다.',
   note: '아래 색인에서 프로젝트를 고르면 구현 방식과 검증 범위가 펼쳐집니다.',
-  facts: ['커머스 SaaS 4년', '공개 저장소 4개', '라이브 데모 3개', '자동화 테스트 1,702건'],
+  facts: ['커머스 SaaS 4년', '공개 저장소 4개', '라이브 데모 3개', '자동화 테스트 2,070건'],
 };
 
 export const INDEX = {
@@ -42,8 +42,8 @@ export const INDEX = {
   count: '04',
   items: [
     { id: 'seller', no: '01', name: '셀러스코프', meta: '640 tests' },
-    { id: 'shortform', no: '02', name: '숏폼 엔진', meta: '751 tests' },
-    { id: 'prop', no: '03', name: '부동산 데이터 허브', meta: '255 tests' },
+    { id: 'shortform', no: '02', name: '숏폼 엔진', meta: '997 tests' },
+    { id: 'prop', no: '03', name: '부동산 데이터 허브', meta: '377 tests' },
     { id: 'voice', no: '04', name: '보이스가드', meta: '56 tests' },
   ],
 };
@@ -173,8 +173,8 @@ export const PROJECTS: Project[] = [
     scope:
       'Meta·YouTube 실발행과 Redis 실서버는 자격 증명이 없어 미검증입니다. 팔로워 여부는 웹훅에 실려 오지 않아 동기화된 값이 없으면 보내지 않는 쪽으로 두었고, 규제 스캐너는 법률 검토가 아니라 규칙에 적힌 표현만 걸러 냅니다.',
     stack: ['Node.js 20', 'TypeScript', 'ffmpeg', 'PHP 8.2', 'MySQL 8.0', 'Redis'],
-    tests: '751 tests — Vitest 566 · PHPUnit 185 · 커버리지 89.7%',
-    testCount: '751',
+    tests: '997 tests — Vitest 812 · PHPUnit 185 · 커버리지 86.2%',
+    testCount: '997',
     demo: 'https://shye-seo.github.io/sns-shortform-automation/',
     code: 'https://github.com/Shye-Seo/sns-shortform-automation',
     shot: shortformShot,
@@ -218,8 +218,8 @@ export const PROJECTS: Project[] = [
     scope:
       '공공데이터 인증키와 AWS 배포는 연결하지 않았습니다. 데모는 번들 표본 데이터로 동작하며, 표본의 범위와 한계는 저장소 문서에 적어 두었습니다.',
     stack: ['React 18', 'Fastify', 'TypeScript', 'PostgreSQL', 'Vite', 'Docker'],
-    tests: '255 tests — 단위·통합 239 · Playwright E2E 16',
-    testCount: '255',
+    tests: '377 tests — 단위·통합 358 · Playwright E2E 19',
+    testCount: '377',
     demo: 'https://shye-seo.github.io/prop-data-hub/',
     code: 'https://github.com/Shye-Seo/prop-data-hub',
     shot: propShot,
@@ -412,14 +412,14 @@ export const APPROACH = {
   },
   tests: {
     label: 'Proof / tests',
-    value: 1702,
+    value: 2070,
     unit: '건',
     title: '자동화 테스트',
     note: '각 저장소 README의 최종 검증 수치 합계입니다.',
     rows: [
       { name: '셀러스코프', count: 640 },
-      { name: '숏폼 엔진', count: 751 },
-      { name: '부동산 허브', count: 255 },
+      { name: '숏폼 엔진', count: 997 },
+      { name: '부동산 허브', count: 377 },
       { name: '보이스가드', count: 56 },
     ],
   },
